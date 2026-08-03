@@ -6,3 +6,12 @@ I’m an aspiring **Data Analyst** passionate about transforming raw data into m
 
 I use **Python, SQL, Power BI, and Excel** to clean, analyze, visualize, and interpret data to support data-driven decision-making.
 
+## 👨‍💻 About Me
+
+I’m an aspiring **Data Analyst** with a strong interest in transforming raw data into actionable business insights.
+
+I work with **Python, SQL, Power BI, and Excel** for data cleaning, exploratory data analysis, business analysis, and interactive dashboard development.
+
+I enjoy working with real-world datasets to identify trends, understand business performance, and communicate insights through clear and meaningful visualizations.
+
+🎯 **Currently seeking entry-level Data Analyst opportunities where I can apply my analytical skills, solve business problems, and continue growing as a data professional.**
