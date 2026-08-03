@@ -51,3 +51,32 @@ I enjoy working with real-world datasets to identify trends, understand business
 * Business Analysis
 * Data Visualization
 * Trend Analysis
+📊 Featured Projects
+🛒 Superstore Sales Analysis
+
+Python | SQL | Power BI | Excel
+
+Analyzed sales, profit, customers, products, categories, regions, and discounts to identify business performance trends and opportunities.
+
+Key Work:
+
+Cleaned and transformed raw sales data using Python
+Performed exploratory data analysis (EDA)
+Developed business-focused SQL queries
+Analyzed sales, profit, customers, products, and regional performance
+Built interactive Power BI dashboards
+Generated actionable business insights
+👥 HR Employee Attrition Analysis
+
+Python | SQL | Power BI
+
+Analyzed employee demographics, departments, job roles, compensation, and attrition patterns to identify factors associated with employee turnover.
+
+Key Work:
+
+Data cleaning and preparation
+Employee attrition analysis
+Department and job-role analysis
+KPI development
+Interactive Power BI dashboard
+Business recommendations
