@@ -156,13 +156,6 @@ My project work and hands-on practice cover:
 
 </div>
 
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Maheshmsss&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
-
-</div>
 
 ### 🐍 Contribution Snake
 
