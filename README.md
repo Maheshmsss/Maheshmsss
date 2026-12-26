@@ -142,20 +142,19 @@ My project work and hands-on practice cover:
 
 ---
 
+
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Maheshmsss&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Maheshmsss&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+<img height="165" src="./profile/stats.svg" alt="GitHub statistics"/>
+<img height="165" src="./profile/top-langs.svg" alt="Top languages"/>
 
 <br/>
 
 <img src="https://streak-stats.demolab.com?user=Maheshmsss&theme=tokyonight&hide_border=true" alt="GitHub streak statistics"/>
 
 </div>
-
----
 
 ## 📈 Contribution Activity
 
