@@ -124,6 +124,22 @@ My project work and hands-on practice cover:
 - Worked with checkpointing, long-term memory, semantic retrieval, and Human-in-the-Loop patterns.
 - Used LangSmith for tracing, debugging, and observability practice.
 
+### 05 · Customer Support Resolution Agent
+
+**AI-powered customer support application for context-aware query resolution and support workflows.**
+
+`Python` `FastAPI` `LangGraph` `Groq LLM` `Sentence Transformers` `RAG` `MCP` `SQL Server` `Docker` `Docker Compose` `HTML` `CSS` `JavaScript`
+
+- Built a LangGraph-based customer support agent using Groq's `openai/gpt-oss-120b` model.
+- Used Retrieval-Augmented Generation (RAG) and Sentence Transformers to support context-aware responses.
+- Integrated MCP tools for order and support-ticket operations.
+- Added Human-in-the-Loop supervisor approval for monetary refund operations.
+- Implemented Role-Based Access Control (RBAC) with CUSTOMER, SUPPORT_AGENT, SUPERVISOR, and ADMIN roles.
+- Included session management, customer data isolation, audit logging, and safeguards for sensitive operations.
+- Connected a FastAPI backend to a web-based frontend and configured Docker Compose deployment.
+
+[View Repository](https://github.com/Maheshmsss/customer-support-resolution-agent)
+
 ---
 
 ## 📊 GitHub Analytics
